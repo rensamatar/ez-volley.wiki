@@ -9,7 +9,7 @@ We have
 
 In _VolleyRequest.class_ we have the static method
 
-```public static void getArrayRequest(String url, final VolleyResponseListener listener){}```
+```public static void getArrayRequest(String url, final VolleyResponseListener listener)```{}
 
 This method will call to API that return JSONArray with HTTP method _GET_.
 

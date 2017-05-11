@@ -1,4 +1,4 @@
-We can make a son array request by the sample code below.
+We can make a json array request by the sample code below.
 Endpoints.GET_JSON_ARRAY_URL is your url that return JSON array.
 
 ```

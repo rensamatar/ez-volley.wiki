@@ -1,4 +1,4 @@
-In _VolleyRequest.class_ we have a methode call
+In _VolleyRequest.class_ we have a GET method call
 
 ```
 VolleyRequest.getObjectRequest(String url, JSONObject body, VolleyResponseListener listener);

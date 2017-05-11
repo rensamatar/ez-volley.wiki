@@ -25,7 +25,7 @@ VolleyRequest.getArrayRequest(Endpoints.GET_JSON_ARRAY_URL, new VolleyResponseLi
                     JSONArray jsonArray = (JSONArray) response;
 
                     // Parse your JSON response here.
-                    Log.d(TAG, "_response son array " + jsonArray.toString());
+                    Log.d(TAG, "_response json array " + jsonArray.toString());
                 }
             }
 

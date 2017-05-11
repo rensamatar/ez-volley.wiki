@@ -1,5 +1,10 @@
-We can make a json array request by the sample code below.
-Endpoints.GET_JSON_ARRAY_URL is your url that return JSON array.
+In _VolleyRequest.class_ we have a GET method call
+
+```
+VolleyRequest.getArrayRequest(String url, VolleyResponseListener listener);
+```
+
+We can make a json array request by the sample code below and _Endpoints.GET_JSON_ARRAY_URL_ is your url that return JSON array.
 
 ```
 VolleyRequest.getArrayRequest(Endpoints.GET_JSON_ARRAY_URL, new VolleyResponseListener() {

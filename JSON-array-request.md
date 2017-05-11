@@ -34,5 +34,5 @@ VolleyRequest.getArrayRequest(Endpoints.GET_JSON_ARRAY_URL, new VolleyResponseLi
                     }
                 });
             }
-        });
+});
 ```
